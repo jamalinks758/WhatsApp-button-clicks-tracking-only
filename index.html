@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Business Name</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Consent Banner CSS -->
+    <link rel="stylesheet" href="https://tagconcierge.github.io/consent-banner-js/dist/consent-banner.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: #075E54;  /* WhatsApp green */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        /* Navigation */
+        nav {
+            background: #128C7E;
+            padding: 12px 0;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+        }
+        
+        nav a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Main Content */
+        main {
+            padding: 40px 0;
+            min-height: 60vh;
+        }
+        
+        /* WhatsApp Button - The Main CTA */
+        .whatsapp-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: transform 0.2s, background 0.2s;
+            border: none;
+            cursor: pointer;
+            margin: 20px 0;
+        }
+        
+        .whatsapp-button:hover {
+            background: #128C7E;
+            transform: scale(1.02);
+        }
+        
+        .whatsapp-button img {
+            width: 24px;
+            height: 24px;
+        }
+        
+        /* Service Cards */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .service-card {
+            background: #f8f9fa;
+            padding: 24px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .service-card h3 {
+            margin-bottom: 12px;
+            color: #075E54;
+        }
+        
+        /* Footer */
+        footer {
+            background: #075E54;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        footer a {
+            color: #ddd;
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            color: white;
+        }
+        
+        /* Custom Consent Banner Styling */
+        .consent-banner-button[href="#accept"] {
+            background-color: #075E54 !important;
+        }
+        
+        .consent-banner-button[href="#accept"]:hover {
+            background-color: #054a3d !important;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Client Business Name</h1>
+        <p>Quality Service | Fast Response | WhatsApp Support</p>
+    </div>
+</header>
+
+<nav>
+    <div class="container">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<main>
+    <div class="container">
+        
+        <!-- Hero Section with WhatsApp Button -->
+        <div style="text-align: center; margin: 40px 0;">
+            <h2>Get Your Free Quote Today</h2>
+            <p style="margin: 15px 0; color: #666;">Message us on WhatsApp for a fast response</p>
+            
+            <!-- WhatsApp Button - Tracked by GA -->
+            <a href="https://wa.me/1234567890?text=Hello%2C%20I%27d%20like%20a%20quote" 
+               class="whatsapp-button" 
+               id="whatsappButton">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12.032 2.001c-5.514 0-9.997 4.485-9.997 10.003 0 1.755.456 3.476 1.326 4.983L2 22.001l5.232-1.315a9.976 9.976 0 004.8 1.215c5.515 0 9.998-4.485 9.998-10.003 0-5.517-4.483-10.002-9.998-10.002zm0 18.397c-1.693 0-3.324-.457-4.724-1.31l-.338-.2-3.102.78.827-3.015-.22-.348a8.342 8.342 0 01-1.386-4.608c0-4.598 3.744-8.343 8.343-8.343 4.599 0 8.343 3.745 8.343 8.343 0 4.598-3.744 8.342-8.343 8.342z"/>
+                    <path d="M16.229 13.753c-.306-.154-1.806-.89-2.086-.991-.279-.102-.482-.154-.685.154-.203.307-.786.992-.964 1.195-.177.204-.355.23-.662.077-.306-.154-1.293-.477-2.463-1.52-.911-.81-1.526-1.81-1.704-2.116-.179-.307-.02-.473.134-.626.138-.138.307-.359.461-.539.154-.179.205-.307.307-.513.103-.205.051-.384-.026-.538-.077-.154-.686-1.653-.94-2.263-.248-.598-.5-.516-.685-.525-.18-.01-.386-.01-.592-.01-.205 0-.538.077-.82.384-.282.307-1.077 1.052-1.077 2.566 0 1.514 1.103 2.977 1.257 3.182.154.205 2.168 3.316 5.258 4.648.734.317 1.308.507 1.756.65.738.236 1.41.203 1.941.123.592-.089 1.806-.739 2.06-1.452.254-.713.254-1.323.178-1.452-.077-.128-.282-.205-.588-.359z"/>
+                </svg>
+                Chat with us on WhatsApp
+            </a>
+        </div>
+        
+        <!-- Services Section -->
+        <h2 style="text-align: center; margin: 40px 0 20px;">Our Services</h2>
+        <div class="services">
+            <div class="service-card">
+                <h3>Service One</h3>
+                <p>Description of your first service offering.</p>
+            </div>
+            <div class="service-card">
+                <h3>Service Two</h3>
+                <p>Description of your second service offering.</p>
+            </div>
+            <div class="service-card">
+                <h3>Service Three</h3>
+                <p>Description of your third service offering.</p>
+            </div>
+        </div>
+        
+        <!-- Alternative WhatsApp Button (smaller, bottom of page) -->
+        <div style="text-align: center; margin: 30px 0;">
+            <p>Questions? <strong>Message us anytime!</strong></p>
+            <a href="https://wa.me/1234567890?text=Hello%2C%20I%20have%20a%20question" 
+               id="whatsappButtonSecondary"
+               style="display: inline-block; background: #25D366; color: white; padding: 10px 20px; border-radius: 50px; text-decoration: none; margin-top: 10px;">
+                📱 Send WhatsApp Message
+            </a>
+        </div>
+        
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2024 Client Business Name. All rights reserved.</p>
+        <p>
+            <a href="/privacy.html">Privacy Policy</a> | 
+            <a href="/terms.html">Terms of Service</a>
+        </p>
+    </div>
+</footer>
+
+<script>
+    // ============================================
+    // CONFIGURATION - EDIT FOR EACH CLIENT
+    // ============================================
+    
+    // REPLACE with your client's actual Google Analytics Measurement ID
+    const GOOGLE_ANALYTICS_ID = 'G-XXXXXXXXXX';
+    
+    // REPLACE with your client's WhatsApp number (full international format)
+    // Example: 1234567890 (without + or spaces)
+    const WHATSAPP_NUMBER = '1234567890';
+    
+    // ============================================
+    // UPDATE WHATSAPP LINKS WITH THE NUMBER
+    // ============================================
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        const buttons = document.querySelectorAll('[id^="whatsappButton"]');
+        buttons.forEach(button => {
+            if (button.href) {
+                button.href = `https://wa.me/${WHATSAPP_NUMBER}?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20your%20services`;
+            }
+        });
+    });
+    
+    // ============================================
+    // CONSENT BANNER CONFIGURATION
+    // ============================================
+    
+    const consentConfig = {
+        display: {
+            mode: 'bar',        // 'bar' at bottom or 'modal' in center
+            wall: false
+        },
+        consent_types: [
+            {
+                name: 'analytics_storage',
+                title: 'Analytics',
+                description: 'We use Google Analytics to understand how visitors interact with our website and which services are most popular.',
+                default: 'denied',
+                require: false
+            }
+        ],
+        modal: {
+            title: 'We value your privacy',
+            description: 'This website uses cookies to improve your experience. We only track WhatsApp button clicks to understand what services interest you.',
+            buttons: {
+                settings: 'Cookie Settings',
+                close: 'Close',
+                reject: 'Reject optional cookies',
+                accept: 'Accept all cookies'
+            }
+        },
+        settings: {
+            title: 'Cookie preferences',
+            description: 'We only use analytics cookies to track WhatsApp button clicks. No personal information is ever collected.',
+            buttons: {
+                reject: 'Reject optional',
+                close: 'Close',
+                save: 'Save preferences',
+                accept: 'Accept all'
+            }
+        }
+    };
+    
+    // ============================================
+    // GOOGLE ANALYTICS LOADING FUNCTION
+    // ============================================
+    
+    function loadGoogleAnalytics() {
+        if (window.gaLoaded) return;
+        window.gaLoaded = true;
+        
+        // Load Google Analytics 4
+        const script = document.createElement('script');
+        script.src = `https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ANALYTICS_ID}`;
+        script.async = true;
+        document.head.appendChild(script);
+        
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function() {
+            window.dataLayer.push(arguments);
+        };
+        
+        gtag('js', new Date());
+        gtag('config', GOOGLE_ANALYTICS_ID);
+        
+        // Track WhatsApp button clicks AFTER GA is loaded
+        trackWhatsAppClicks();
+        
+        console.log('Google Analytics loaded with consent');
+    }
+    
+    // ============================================
+    // TRACK WHATSAPP BUTTON CLICKS (NO PII)
+    // ============================================
+    
+    function trackWhatsAppClicks() {
+        const buttons = document.querySelectorAll('[id^="whatsappButton"]');
+        
+        buttons.forEach(button => {
+            button.addEventListener('click', function() {
+                if (window.gtag && typeof window.gtag === 'function') {
+                    gtag('event', 'whatsapp_click', {
+                        'event_category': 'engagement',
+                        'event_label': 'contact_whatsapp',
+                        'button_location': this.id === 'whatsappButton' ? 'hero_section' : 'footer_section',
+                        'value': 1
+                    });
+                    console.log('WhatsApp click tracked');
+                }
+            });
+        });
+    }
+    
+    // ============================================
+    // CONSENT STORAGE FUNCTIONS
+    // ============================================
+    
+    function loadConsentState() {
+        const saved = localStorage.getItem('cookie_consent');
+        if (saved) {
+            try {
+                const parsed = JSON.parse(saved);
+                if (parsed.analytics_storage === 'granted') {
+                    loadGoogleAnalytics();
+                }
+                return parsed;
+            } catch(e) {
+                return {};
+            }
+        }
+        return {};
+    }
+    
+    function saveConsentState(consentState) {
+        localStorage.setItem('cookie_consent', JSON.stringify(consentState));
+        
+        if (consentState.analytics_storage === 'granted') {
+            loadGoogleAnalytics();
+        }
+    }
+    
+    // ============================================
+    // INITIALIZE CONSENT BANNER
+    // ============================================
+    
+    window.addEventListener('load', function() {
+        if (typeof cookiesBannerJs !== 'undefined') {
+            cookiesBannerJs(loadConsentState, saveConsentState, consentConfig);
+        } else {
+            console.warn('Consent banner script not loaded.');
+            // Fallback: load GA immediately if consent banner fails
+            loadGoogleAnalytics();
+        }
+    });
+</script>
+
+<!-- Load Consent Banner Script -->
+<script src="https://tagconcierge.github.io/consent-banner-js/dist/consent-banner.js"></script>
+
+</body>
+</html>
